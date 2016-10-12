@@ -10,7 +10,7 @@
 6. Always assign the proper label(s) following the [[labels guide|https://github.com/SIB-Colombia/metaprojects-burndown/wiki/Labels]], please don't be lazy.
 7. Only if you're aware of the milestone please assign it.
 
-<img src='https://raw.githubusercontent.com/wiki/SIB-Colombia/metaprojects-burndown/wiki-docs/images/submit.png'/>
+<img src='https://raw.githubusercontent.com/wiki/SIB-Colombia/metaprojects-burndown/images/submit.png'/>
 
 ###If you want to resolve
 
@@ -22,4 +22,4 @@
 
 > If can't be done explain why **in as much detail as possible**, and in a reasonable time before the milestone deadline.
 
-<img src='https://raw.githubusercontent.com/wiki/SIB-Colombia/metaprojects-burndown/wiki-docs/images/resolve.png'/>
+<img src='https://raw.githubusercontent.com/wiki/SIB-Colombia/metaprojects-burndown/images/resolve.png'/>
