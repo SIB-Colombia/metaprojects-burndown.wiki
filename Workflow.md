@@ -12,7 +12,7 @@
 5. Also during a sprint planning meeting, we choose a subset of the issues labeled as `sprint-candidates` to be part of the sprint. We also change the assignees on this step. Be careful because GitHub only lets you assign one person per issue.
 
 6. To make an issue part of the sprint, (1) remove sprint-candidates label, (2) add the corresponding milestone, and (3) set the pipeline to Ready for Development. We use milestones to indicate the status of “in current sprint.” If we used labels instead, (1) they’d clutter the ZenHub board, and (2) the labels (e.g. `current-sprint`) would need to be removed when we finish the sprint, which adds an extra step.
-![Sprint workflow](/images/workflow.png)
+![Sprint workflow](images/workflow.png)
 
 7. When you’re ready to work on a issue in `Ready for Development`, create a branch on GitHub and move the issue to `In Progress` using ZenHub.
 
