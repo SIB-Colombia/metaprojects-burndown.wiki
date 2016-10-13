@@ -1,0 +1,1 @@
+Based on ideas from: [Scrum/Kanban on Trello v.s. GitHub Issues with ZenHub](http://devblog.edsurge.com/scrum-kanban-trello-github-issues/)
