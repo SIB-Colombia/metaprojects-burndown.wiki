@@ -1,3 +1,13 @@
+## Development backlog
+This labels indicate the current state process for backlog stories (issues) selection.
+
+<img src='https://raw.githubusercontent.com/wiki/SIB-Colombia/metaprojects-burndown/images/backlog_labels.png'/>
+
+| Name | Description
+| --- | ---
+|  | sdasd
+
+
 ##Usual
 | Nombre      | Descripción
 | :-------------: |:-------------
@@ -20,5 +30,4 @@
 | _medium_| Fue un cambio de esfuerzo medio, cambios en menos de 256 lineas o menos de 64 _core lines_.
 | _master_ | Fue un cambio de esfuerzo alto, cambios en más de 256 lineas o más de 64 _core lines_.
 | _wontfix_ | El _issue_ no se puede resolver. Se necesita una revisión especializada a fondo.
-
 
