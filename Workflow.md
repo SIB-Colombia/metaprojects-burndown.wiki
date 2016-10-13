@@ -1,7 +1,7 @@
 # Github workflow:
 
 1. To add a new story, simply create a new issue and add a backlog label (e.g. `ready-to-discuss` or `gathering-requirements`). The initial spec can be simple (e.g. just a screenshot, conversation log, etc). Just add details via comments as the story progresses. Once enough details are added, they’ll become `ready-to-discuss`.
-![Example of conversation related to an issue](/images/conversation_example.png)
+![Example of conversation related to an issue](images/conversation_example.png)
 
 2. Always assign someone when creating a card. The assignee could be a project owner or whoever has reported the bug.
 
