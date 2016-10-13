@@ -1,7 +1,7 @@
 ## Development backlog
 This labels indicate the current state process for backlog stories (issues) selection.
 
-<img src='https://raw.githubusercontent.com/wiki/SIB-Colombia/metaprojects-burndown/images/backlog_labels.png'/>
+![Backlog labels](images/backlog_labels.png)
 
 | Name | Description
 | --- | ---
